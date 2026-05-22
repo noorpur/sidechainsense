@@ -1,0 +1,12 @@
+label,support,accuracy,precision,recall,f1
+label_buried_hydrophobe,29,0.9968233799237611,1.0,0.8275862068965517,0.9056603773584906
+label_exposed_charged,102,1.0,1.0,1.0,1.0
+label_exposed_polar,140,1.0,1.0,1.0,1.0
+label_aromatic_candidate,95,0.9987293519695044,0.979381443298969,1.0,0.9895833333333334
+label_disulfide_capable,88,1.0,1.0,1.0,1.0
+label_sulfur_sidechain,101,1.0,1.0,1.0,1.0
+label_backbone_special,182,1.0,1.0,1.0,1.0
+label_ligand_contact,259,1.0,1.0,1.0,1.0
+label_interface_candidate,24,1.0,1.0,1.0,1.0
+label_metal_binding_candidate,0,1.0,0.0,0.0,0.0
+label_flexible_surface,21,0.9961880559085133,1.0,0.7142857142857143,0.8333333333333334

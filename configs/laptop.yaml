@@ -1,0 +1,39 @@
+project:
+  name: sidechainsense_laptop
+  seed: 13
+
+dataset:
+  pdb_ids:
+    - 1UBQ
+    - 1CRN
+    - 1AKE
+    - 2PTC
+    - 1MBO
+  download_url_template: "https://files.rcsb.org/download/{pdb_id}.cif"
+
+features:
+  neighbor_radius_angstrom: 6.0
+  interface_radius_angstrom: 5.0
+  ligand_contact_radius_angstrom: 4.0
+  metal_contact_radius_angstrom: 3.0
+  buried_sasa_threshold: 35.0
+  exposed_sasa_threshold: 85.0
+  neighbor_dense_threshold: 14
+  interface_contact_threshold: 3
+
+model:
+  test_size: 0.25
+  tune_grid:
+    n_estimators: [100, 200]
+    max_depth: [null, 12]
+    min_samples_leaf: [1, 2]
+
+paths:
+  raw_dir: "data/raw"
+  feature_table: "data/processed/residue_features.csv"
+  model_path: "models/sidechain_labeler.joblib"
+  metrics_path: "results/metrics.csv"
+  per_label_metrics_path: "results/per_label_metrics.csv"
+  tuning_results_path: "results/tuning_results.csv"
+  example_annotations: "results/example_annotations.csv"
+  report_path: "reports/analysis_report.md"

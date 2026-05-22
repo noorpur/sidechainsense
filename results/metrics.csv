@@ -1,0 +1,2 @@
+micro_f1,macro_f1,mean_label_accuracy,n_rows,n_structures,n_train,n_test,n_labels,best_n_estimators,best_max_depth,best_min_samples_leaf
+0.9937288953207911,0.8844160949113781,0.9992491625274345,6023,19,4449,1574,11,200,None,2
